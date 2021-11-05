@@ -5,7 +5,7 @@ The phases of testing were performed during the following dates:
 * Phase 2: April 27 - May 15, 2020
 * Phase 3: October 12 - October 30, 2020
 
-Each test used during user testing is listed below verbatim, with a breakdown denoting entrance surveys, the actual user test, and exit surveys. All tests were created in LibWizard, and each portion of the test was broken into multiple surveys linked together to keep any personal information in the entrance surveys separate from responses in the user test and exit survey. All tests were administered via email.
+Each test used during user testing is listed below verbatim, with a breakdown denoting entrance surveys, the actual user test, and exit surveys. All tests were created in LibWizard, and each portion of the test was broken into multiple surveys linked together to keep any personal information in the entrance surveys separate from responses in the user test and exit survey. Results from each test can be found in LibWizard. All tests were administered via email.
 
 ***
 
@@ -177,28 +177,28 @@ _Instructions_: Please complete the following survey regarding your experience d
 Thank you for participating in Heterick Memorial Library's Website Survey. The following survey contains questions about the new Heterick Memorial Library website, and should only take **5-10 minutes** to complete. Please be as detailed as possible in your answers, and if needed, feel free to refer to the [library website](library.onu.edu) at any time. Links to the library website will be available throughout the survey, and will open in a separate window on your web browser. **Your answers on this survey are completely anonymous.**
 
 ### Survey
-_Instructions_: In this section, you'll be asked questions about the Heterick Library's search box, which is located on the website's homepage. Feel free to view and use the search box while answering the following questions, by visiting the library's website.
+_Instructions_: In this section, you'll be asked questions about the Heterick Library's search box, which is located on the website's homepage. [Feel free to view and use the search box while answering the following questions, by visiting the library's website.](library.onu.edu)
 
-1. Is it easy to use the library's search box to find sources through the library? Click this linked text to view the library website. a. Yes b. No
+1. Is it easy to use the library's search box to find sources through the library? [Click this linked text to view the library website.](library.onu.edu) a. Yes b. No
 2. If no, what part of the search box do you find challenging? Please be as detailed as possible in your description below.
-3. Do you know what each of the tabs on the library's search box are used to search for? Click this linked text to view the library website. a. Yes b. No
+3. Do you know what each of the tabs on the library's search box are used to search for? [Click this linked text to view the library website.](library.onu.edu) a. Yes b. No
 4. If no, what tabs are you unfamiliar with? Do you have any suggestions for making the tabs more recognizable? Please detail your response below.
-5. Do you have any thoughts or improvements you'd like to share regarding the search box on the new library website? Please be as detailed as possible below. Feel free to use examples from the library website when answering this question.
+5. Do you have any thoughts or improvements you'd like to share regarding the search box on the new library website? Please be as detailed as possible below. [Feel free to use examples from the library website when answering this question.](library.onu.edu)
 
 _Instructions_: In this next section, you'll be asked questions about the blue navigation bar that appears at the top of all of the library's webpages. [Please feel free to view and use the navigation bar on the library's website while answering the following questions.](library.onu.edu)
 
-6. Are the names of each tab in the navigation bar understandable? Do they make sense to you? Click this linked text to view the library website. a. Yes b. No
+6. Are the names of each tab in the navigation bar understandable? Do they make sense to you? [Click this linked text to view the library website.](library.onu.edu) a. Yes b. No
 7. If no, what tabs do you think need additional clarification? Please be as detailed as possible below.
-8. Are the names of the library webpages listed in the navigation bar descriptive? Do they make sense to you? Click this linked text to view the library website. a. Yes b. No
-9. Do you have any thoughts or improvements you'd like to share regarding the navigation bar on the new library website? Please be as detailed as possible below. Feel free to use examples from the library website when answering this question.
+8. Are the names of the library webpages listed in the navigation bar descriptive? Do they make sense to you? [Click this linked text to view the library website.](library.onu.edu) a. Yes b. No
+9. Do you have any thoughts or improvements you'd like to share regarding the navigation bar on the new library website? Please be as detailed as possible below. [Feel free to use examples from the library website when answering this question.](library.onu.edu)
 
 _Instructions_: In this final section, please tell us your thoughts on the website overall. [As always, feel free to refer back to the library website when answering these questions.](library.onu.edu)
 
-10. Overall, have you had any trouble finding information about the library or navigating to a specific page on the library website? Click this linked text to view the library website. a. Yes b. No
+10. Overall, have you had any trouble finding information about the library or navigating to a specific page on the library website? [Click this linked text to view the library website.](library.onu.edu) a. Yes b. No
 11. If yes, please explain below what issues you've run into below. Feel free to provide any examples from the website.
-12. Is information on the Heterick Library website easy to read and understand? Click this linked text to view the library website. a. Yes b. No
+12. Is information on the Heterick Library website easy to read and understand? [Click this linked text to view the library website.](library.onu.edu) a. Yes b. No
 13. If no, please explain below. Feel free to provide any examples from the website.
-14. Overall, is the information on the library website organized in a clear and understandable way? Click this linked text to view the library website. a. Yes b. No
+14. Overall, is the information on the library website organized in a clear and understandable way? [Click this linked text to view the library website.](library.onu.edu) a. Yes b. No
 15. If no, please explain below. Feel free to provide any examples from the website.
-16. Overall, how satisfied are you with the Heterick Memorial Library Website? Click this linked text to view the library website. a. Very Satisfied b. Satisfied c. Neutral d. Unsatisfied e. Very Unsatisfied
-17. Please provide any additional feedback, including comments and suggestions, you have regarding the overall website below. Feel free to use examples from the library website when answering this question.
+16. Overall, how satisfied are you with the Heterick Memorial Library Website? [Click this linked text to view the library website.](library.onu.edu) a. Very Satisfied b. Satisfied c. Neutral d. Unsatisfied e. Very Unsatisfied
+17. Please provide any additional feedback, including comments and suggestions, you have regarding the overall website below. [Feel free to use examples from the library website when answering this question.](library.onu.edu)
