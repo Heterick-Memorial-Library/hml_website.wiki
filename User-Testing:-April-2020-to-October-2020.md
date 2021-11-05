@@ -5,7 +5,7 @@ The phases of testing were performed during the following dates:
 * Phase 2: April 27 - May 15, 2020
 * Phase 3: October 12 - October 30, 2020
 
-Each test used during user testing is listed below verbatim, with a breakdown denoting entrance surveys, the actual user test, and exit surveys. All tests were created in LibWizard, and each portion of the test was broken into multiple surveys linked together to keep any personal information in the entrance surveys separate from responses in the user test and exit survey. Results from each test can be found in LibWizard. All tests were administered via email.
+Each test used during user testing is listed below verbatim, with a breakdown denoting entrance surveys, the actual user test, and exit surveys. During the final phase of testing, student participants were entered into a raffle to receive a prize for completing the survey. All tests were created in LibWizard, and each portion of the test was broken into multiple surveys linked together to keep any personal information in the entrance surveys separate from responses in the user test and exit survey. Results from each test can be found in LibWizard. All tests were administered via email.
 
 ***
 
