@@ -8,6 +8,6 @@ Code on the library website can be located in the following locations:
 * Look & Feel (LibGuides, LibCal, and LibAnswers)
 * Groups (LibGuides)
 
-Full code files can be uploaded and added to our website under the LibGuides>Admin>Look & Feel>Custom JS/CSS>Upload Customization Files. It is here that you'll add any updated CSS or JS files and add them to the website via their Include Code/URL/.
+Full code files can be uploaded and added to our website under LibGuides>Admin>Look & Feel>Custom JS/CSS>Upload Customization Files. It is here that you'll add any updated CSS or JS files and add them to the website via their Include Code/URL.
 
-Additionally, it's very important to check to make sure that any changes you make to a file are properly displayed on the website. To do that 
+Additionally, it's very important to check to make sure that any changes you make to a code file will properly display on the website. To do that, be sure to first add any new files to the Website Test group in LibGuides before placing it on the website proper.
