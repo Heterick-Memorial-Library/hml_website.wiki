@@ -38,4 +38,14 @@ In order to maintain the current set up of the website, multiple groups have bee
 * Test Group
 * Website Test Group
 
-The design of these pages can all be altered using the pencil icon next to each group name. Under this page, you'll find tabs similar to those located under Admin>Look & Feel. Further information on each of these groups can be found on the Group wiki page.
+The design of these pages can all be altered using the pencil icon next to each group name. Under this page, you'll find tabs similar to those located under Admin>Look & Feel. Further information on each of these groups can be found on the Webpage Groups wiki page.
+
+## LibCal Workflow
+Similar to LibGuides, much of the code currently used for LibCal is located under Admin>Look & Feel. While code files can't be hosted here, you can still add the Include Code/URL link for the files from LibGuides to add them to the appropriate field. As a note, it is recommended against using code that is heavily specific to LibGuides in LibCal, as it can have adverse effect on LibCal pages. However, as much of the CSS and JS is general, this issue is mostly avoided. Additionally, it's important to remember to update the header and/or footer HTML here if any changes are made to it in LibGuides or LibAnswers. 
+
+The only major difference for LibCal as compared to LibGuides when it comes to webpage development is the Hours Page Editor tab under Look & Feel. This editor is for the page used to host the University Libraries hours, and operates somewhat similar to creating a LibGuide page, though with less bells and whistles. When accessing the editor for the Hours page, you'll note that CSS is removed from the page, so it'll appear a bit wonky on the backend.
+
+## LibAnswers Workflow
+Code to alter the look of LibAnswers is located under Admin>System Settings>Look & Feel. As with LibCal, the fields to change the overall CSS/JS used on LibAnswers pages, and the HTML fields for the header and footer are located here. While the code files for the website cannot be hosted in LibAnswers, the Include Code/URL for the files in LibGuides can be added to the appropriate fields.
+
+Similar to LibCal, it is recommended against using code that is heavily specific to LibGuides in LibCal, as it can have adverse effect on LibAnswers pages. For general code that can be shared across LibAnswers, LibCal, and LibGuides, it's important to make sure that this code is updated should any changes be made to one, such as the header and/or footer.
