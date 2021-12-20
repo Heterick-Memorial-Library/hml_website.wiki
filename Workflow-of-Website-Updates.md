@@ -38,7 +38,7 @@ In order to maintain the current set up of the website, multiple groups have bee
 * Test Group
 * Website Test Group
 
-The design of these pages can all be altered using the pencil icon next to each group name. Under this page, you'll find tabs similar to those located under Admin>Look & Feel. Further information on each of these groups can be found on the Webpage Groups wiki page.
+The design of these pages can all be altered using the pencil icon next to each group name. Under this page, you'll find tabs similar to those located under Admin>Look & Feel. Further information on each of these groups can be found on the [Website Groups wiki page](https://github.com/Heterick-Memorial-Library/hml_website/wiki/Website-Groups).
 
 ## LibCal Workflow
 Similar to LibGuides, much of the code currently used for LibCal is located under Admin>Look & Feel. While code files can't be hosted here, you can still add the Include Code/URL link for the files from LibGuides to add them to the appropriate field. As a note, it is recommended against using code that is heavily specific to LibGuides in LibCal, as it can have adverse effect on LibCal pages. However, as much of the CSS and JS is general, this issue is mostly avoided. Additionally, it's important to remember to update the header and/or footer HTML here if any changes are made to it in LibGuides or LibAnswers. 
