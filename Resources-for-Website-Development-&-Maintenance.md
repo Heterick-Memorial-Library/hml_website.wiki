@@ -28,7 +28,7 @@
 * [CSS Index of Codes](https://www.w3schools.com/cssref/default.asp)
 * [HTML Index of Codes](https://www.w3schools.com/tags/default.asp)
 * [JS Index of Codes](https://www.w3schools.com/jsref/default.asp)
-* [EBSCO Search Box Builder (to be used in combination with new Search Box code)](http://support.ebscohost.com/eit/sbb.php)
+* [EBSCO Search Box Builder](https://searchbox.ebsco.com/)
 
 # Example Library Websites from PCDIR Listserv & Outside SpringShare List
 * [Tidewater Community College Libraries](https://libguides.tcc.edu/LibraryPage)
