@@ -1,0 +1,18 @@
+# Introduction
+The following details the procedures to take via the website and online in communicating that the Heterick Memorial Library building is unexpectedly closed/closing in the rare cases where that happens. These procedures are done in addition to our usual communication methods to the ONU community.
+# Update Hours in LibCal
+The hours of operation for the Heterick Library, Taggart Library, the University Archives, and their subsequent departments are listed in LibCal, under Admin>Hours. In the case where one of the buildings must be closed, the hours for the impacted areas should be updated using the Exception option listed next to each entry in their respective table. Simply list the date when the building will be closed, and/or the new time the building will be closing, and then press Add New Exception.
+
+Doing this will update our Hours widgets located throughout the library website, our Hours page, and will update our room reservation system to prevent users from booking rooms during the time we're closed. Librarians should also be reminded to update their appointment pages if needed, as well.
+# Update Hours in Google
+In order to better manage Heterick Memorial Library's web presence, the library has a Business Profile via Google, through which we can quickly update the hours for the building as they'll appear in the search engine. To update theses hours, users listed on the Business Profile can access it by logging into their ONU email account, and selecting the Business Profile from the list of Google Apps.
+
+Once in the Business Profile, select Info from the left-hand column, and then navigate to Special Hours. If you're unsure which section is which, the Special Hours section is located beneath our regularly listed hours and right below a section labeled More Hours (As a note, More Hours is specifically for labelling when certain services happen, which Heterick Memorial Library does not do). Once you've reached the screen where you can edit the Special Hours section, scroll down (if needed) and choose Add New Date. From there, simply add the date that the library will be closed. If the library needs to close early, you can add that information by selecting Add New Date again, and listing the appropriate times.
+# Update Emergency Notice Box
+Located at the top of both Heterick Memorial Library's homepage and the University Archives' homepage is a box labeled Emergency Notice. This box is used to convey important information regarding the library and archives to our patrons whenever a sudden change occurs, such as the building unexpectedly closing. When not in use, this box is hidden form public view.
+
+To edit and enable the box to appear to the public, go to the guide labeled Heterick Memorial Library on LibGuides, under Content>Guides. Once there, you should see the box at the top of the page. Simply edit the text that appears there as you would for any box in LibGuides, and hit save. Next, turn off Draft Mode for the box, which will allow it to appear publicly on the library's homepage.
+
+After you've edited and turned on the box for the homepage, navigate to the University Archives page under Content>Guides. While the boxes are linked and you won't need to edit the text again, you will still need to turn off Draft Mode for the box listed here in order for it to appear to the public.
+
+Once the Emergency Notice box is no longer needed, head back the respective pages via Content>Guides and re-enable Draft Mode for both.
