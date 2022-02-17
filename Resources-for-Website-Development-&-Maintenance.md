@@ -9,6 +9,7 @@
 * [Groups: Customize a group's homepage](https://ask.springshare.com/libguides/faq/937)
 * [Groups: Assign a guide to a group](https://ask.springshare.com/libguides/faq/789)
 * [Look & Feel: Customize page layout templates for guides](https://ask.springshare.com/libguides/faq/1077)
+* [Training: Alert Boxes for LibGuides homepages](https://training.springshare.com/friendly.php?s=libguides/tidbit/alert-boxes)
 ## LibCal
 * [Hours: Manage the hours and exceptions for a library or department](https://ask.springshare.com/libcal/faq/1272)
 * [Hours: Create and manage weekly hours templates for libraries & departments](https://ask.springshare.com/libcal/faq/1268)
